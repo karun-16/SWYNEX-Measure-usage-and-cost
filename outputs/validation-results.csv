@@ -1,0 +1,5 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (24 valid records),"24 records accepted; estimated total = 3,015.559 CU (rounded 3,015.56 CU)","24 records accepted; estimated total = 3,015.559 CU (rounded 3,015.56 CU)",PASS,tests/test_cost_model.py::test_normal_input; outputs/cost-summary.json
+T02,Empty input (header only),Reject input with no data records,ValueError: Input contains no data records.,PASS,tests/test_cost_model.py::test_empty_input_rejected; evidence/validation-suite.txt
+T03,Constraint violation (negative requests),Reject negative usage values,ValueError: Row 2: usage and unit_cost must be non-negative.,PASS,tests/test_cost_model.py::test_negative_usage_rejected; evidence/validation-suite.txt
+T04,Missing required column,Reject file missing storage_gb,ValueError: Missing required columns: storage_gb,PASS,tests/test_cost_model.py::test_missing_column_rejected; evidence/validation-suite.txt

@@ -1,0 +1,62 @@
+{
+  "record_count": 24,
+  "total_requests": 111757,
+  "total_storage_gb": 164.0,
+  "total_estimated_cost_cu": 3015.56,
+  "by_environment": {
+    "local": {
+      "records": 11,
+      "requests": 51163,
+      "storage_gb": 62.0,
+      "cost_cu": 1292.22
+    },
+    "preview": {
+      "records": 13,
+      "requests": 60594,
+      "storage_gb": 102.0,
+      "cost_cu": 1723.34
+    }
+  },
+  "by_component": {
+    "compute": {
+      "records": 7,
+      "requests": 33206,
+      "storage_gb": 39.0,
+      "cost_cu": 828.79
+    },
+    "network": {
+      "records": 7,
+      "requests": 29699,
+      "storage_gb": 54.0,
+      "cost_cu": 774.84
+    },
+    "storage": {
+      "records": 10,
+      "requests": 48852,
+      "storage_gb": 71.0,
+      "cost_cu": 1411.93
+    }
+  },
+  "budget": {
+    "total_actual_cost_cu": 3015.56,
+    "total_synthetic_budget_cap_cu": 3200.0,
+    "environments": [
+      {
+        "environment": "local",
+        "actual_estimated_cost_cu": 1292.22,
+        "synthetic_budget_cap_cu": 1400.0,
+        "utilization_pct": 92.3,
+        "status": "WARNING",
+        "warning_threshold_pct": 80.0
+      },
+      {
+        "environment": "preview",
+        "actual_estimated_cost_cu": 1723.34,
+        "synthetic_budget_cap_cu": 1800.0,
+        "utilization_pct": 95.74,
+        "status": "WARNING",
+        "warning_threshold_pct": 80.0
+      }
+    ]
+  }
+}

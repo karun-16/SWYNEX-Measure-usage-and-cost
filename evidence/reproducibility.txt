@@ -1,0 +1,14 @@
+Task 03 reproducibility record
+Input: inputs/practice-data.csv (24 synthetic records)
+Commands:
+  python app/cost_model.py
+  python tests/run_validation.py
+  python app/build_workbook.py
+Expected summary:
+  Requests: 111757
+  Storage: 164 GB
+  Estimated cost: 3015.56 CU
+  Local: 1292.22 / 1400 CU (WARNING)
+  Preview: 1723.34 / 1800 CU (WARNING)
+Validation suite: 4 tests, 0 failures, 0 errors.
+Model caveat: CU per 1,000 requests is an explicitly documented simulation assumption; no real cloud prices are represented.
